@@ -5,6 +5,7 @@ import { buildBreadcrumbJsonLd } from "@/lib/breadcrumb-jsonld";
 import { getToolBySlug } from "@/lib/tools/registry";
 import { FAQ_ITEMS } from "@/components/tools/BmiCalculatorFaq";
 import BmiCalculator from "@/components/tools/BmiCalculator";
+import BmiCalculatorContent from "@/components/tools/BmiCalculatorContent";
 import BmiCalculatorFaq from "@/components/tools/BmiCalculatorFaq";
 import ToolViewTracker from "@/components/tools/ToolViewTracker";
 
@@ -81,6 +82,7 @@ export default function BmiCalculatorPage() {
         <BmiCalculator />
       </main>
 
+      <BmiCalculatorContent />
       <BmiCalculatorFaq />
     </div>
   );
