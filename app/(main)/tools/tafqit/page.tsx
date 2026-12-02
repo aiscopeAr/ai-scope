@@ -5,6 +5,7 @@ import { buildBreadcrumbJsonLd } from "@/lib/breadcrumb-jsonld";
 import { getToolBySlug } from "@/lib/tools/registry";
 import { FAQ_ITEMS } from "@/components/tools/TafqitFaq";
 import Tafqit from "@/components/tools/Tafqit";
+import TafqitContent from "@/components/tools/TafqitContent";
 import TafqitFaq from "@/components/tools/TafqitFaq";
 import ToolViewTracker from "@/components/tools/ToolViewTracker";
 
@@ -80,6 +81,8 @@ export default function TafqitPage() {
       <main className="container mx-auto max-w-5xl px-4 pb-16">
         <Tafqit />
       </main>
+
+      <TafqitContent />
 
       <TafqitFaq />
     </div>
