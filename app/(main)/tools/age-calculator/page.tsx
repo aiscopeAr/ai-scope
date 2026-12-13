@@ -5,6 +5,7 @@ import { buildBreadcrumbJsonLd } from "@/lib/breadcrumb-jsonld";
 import { getToolBySlug } from "@/lib/tools/registry";
 import { FAQ_ITEMS } from "@/components/tools/AgeCalculatorFaq";
 import AgeCalculator from "@/components/tools/AgeCalculator";
+import AgeCalculatorContent from "@/components/tools/AgeCalculatorContent";
 import AgeCalculatorFaq from "@/components/tools/AgeCalculatorFaq";
 import ToolViewTracker from "@/components/tools/ToolViewTracker";
 
@@ -80,6 +81,8 @@ export default function AgeCalculatorPage() {
       <main className="container mx-auto max-w-5xl px-4 pb-16">
         <AgeCalculator />
       </main>
+
+      <AgeCalculatorContent />
 
       <AgeCalculatorFaq />
     </div>
